@@ -1,1 +1,3 @@
 [Lab System Admin SYS FUND.docx](https://github.com/connor0329/repository-1/files/12839416/Lab.System.Admin.SYS.FUND.docx)
+Someone could use task scheduler maliciously by setting up harmful programs you are unaware of to run a specified times
+Event viewer can be useful when investigating a security incident because you can see when a security breach happened, which source it came from, and the level
