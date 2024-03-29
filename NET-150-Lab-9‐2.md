@@ -1,0 +1,1 @@
+In todays lab I configured a network with two routers, two switches with each router, and 5 total pcs (3 connected to 2 switches and a router) and (2 connected to 2 separate switches). I used my knowledge of static routing to properly configure the routers in CLI so they can communicate with each other.
