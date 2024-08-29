@@ -96,6 +96,7 @@ and another for the LAN
 
 
 **Definitions:**
+
 WAN (Wide Area Network)- connects your internal network to external networks, such as the internet, allowing for communication past just your local network
 
 LAN (Local Are Network)- a private network that connects devices within a limited area, like home or office, so they can communicate and share resources
