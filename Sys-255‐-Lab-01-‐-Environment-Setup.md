@@ -22,6 +22,7 @@ EX:
 I set the IP addresses for the WAN upstream gateway and the LAN's IP address using the Pfsense console
 
 EX:
+
 WAN
 * In the console type "2" to set Interface IP, type "1" to select WAN 
 * Don't use DHCP 
@@ -57,8 +58,16 @@ EX:
 * Properties
 * Click on, "Internet Protocol Version 4 (TCP/IPv4)", properties
 * Fill out properly like this:
+
 ![image](https://github.com/user-attachments/assets/f590b5b3-fd58-4d97-b8ac-119d28087ac1)
 - The default gateway and preffered DNS server are both the LAN's IP address
+
+4. Pfsense GUI configuration
+
+I adjusted the Pfsense firewall using the GUI configuration to connect the Windows 10 VM to the internt
+
+EX:
+
 
 
 ***
