@@ -24,10 +24,41 @@ I set the IP addresses for the WAN upstream gateway and the LAN's IP address usi
 EX:
 WAN
 * In the console type "2" to set Interface IP, type "1" to select WAN 
-* don't use DHCP 
+* Don't use DHCP 
 * 24-bit subnet mask "255.255.255.0"
 * Upstream gateway is my personal IP address, **"10.0.17.108"**
+* Don't use IPv6 or DCHP
+* Press <enter> for IPv6 configuration
+* Respond no for "HTTP for the GUI"
 
+LAN
+* In the console type "2" to set Interface IP, type "2" to select LAN
+* Don't use DHCP
+* LAN IP address is "10.0.5.2"
+* 24-bit subnet mask, "255.255.255.0"
+* no upstream LAN gateway 
+* Press <enter>
+* No DHCP
+* Press <enter> for IPv6 configuration
+* Don't revert to HTTP
+
+![image](https://github.com/user-attachments/assets/825ac752-e6e0-45da-b229-b2d0da23cd52)
+
+
+
+3. Setup proper network configuration on the Windows 10 VM "wks01"
+
+I setup the correct IP address, subnet mask, default gateway, and Preferred DNS server to connect to internet using Windows settings
+
+EX:
+* Open Windows settings
+* Ethernet, change adapter options
+* Double click Ethernet0
+* Properties
+* Click on, "Internet Protocol Version 4 (TCP/IPv4)", properties
+* Fill out properly like this:
+![image](https://github.com/user-attachments/assets/f590b5b3-fd58-4d97-b8ac-119d28087ac1)
+- The default gateway and preffered DNS server are both the LAN's IP address
 
 
 ***
