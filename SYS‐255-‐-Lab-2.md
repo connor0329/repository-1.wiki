@@ -26,6 +26,7 @@ Network Configuration
 
 * Click on the internet tab in the bottom right of the home screen, Network and Internet settings 
 <img width="357" alt="image" src="https://github.com/user-attachments/assets/96bfdab3-f288-45e8-ab6f-a68c1c6a9a6a">
+
 *Change adapter options
 *Double click Ethernet
 *Properties
