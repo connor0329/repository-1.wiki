@@ -25,6 +25,7 @@ EX:
 Network Configuration
 
 * Click on the internet tab in the bottom right of the home screen, Network and Internet settings 
+
 <img width="357" alt="image" src="https://github.com/user-attachments/assets/96bfdab3-f288-45e8-ab6f-a68c1c6a9a6a">
 
 *Change adapter options
@@ -36,6 +37,7 @@ Network Configuration
    *Netmask: 255.255.255.0
    *Gateway 10.0.5.2 
    *DNS 10.0.5.2
+
 <img width="406" alt="image" src="https://github.com/user-attachments/assets/9fa78ffa-1863-4397-b32c-9e4a2d9c4510">
 
 
