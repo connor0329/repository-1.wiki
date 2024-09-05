@@ -28,15 +28,15 @@ Network Configuration
 
 <img width="357" alt="image" src="https://github.com/user-attachments/assets/96bfdab3-f288-45e8-ab6f-a68c1c6a9a6a">
 
-*Change adapter options
-*Double click Ethernet
-*Properties
-*Click on IPv4, properties 
-*Fill out the proper configurations:
-   *IP Address:  10.0.5.5
-   *Netmask: 255.255.255.0
-   *Gateway 10.0.5.2 
-   *DNS 10.0.5.2
+* Change adapter options
+* Double click Ethernet
+* Properties
+* Click on IPv4, properties 
+* Fill out the proper configurations:
+   * IP Address:  10.0.5.5
+   * Netmask: 255.255.255.0
+   * Gateway 10.0.5.2 
+   * DNS 10.0.5.2
 
 <img width="406" alt="image" src="https://github.com/user-attachments/assets/9fa78ffa-1863-4397-b32c-9e4a2d9c4510">
 
