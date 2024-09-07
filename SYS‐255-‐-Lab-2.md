@@ -15,7 +15,7 @@ EX:
 <img width="884" alt="image" src="https://github.com/user-attachments/assets/c7672724-fd2a-4710-8efa-d38f28877cc6">
 
 
-***
+
 
 2. Host and network configuration
 
@@ -48,7 +48,7 @@ Host configuration
 * Change the computer name to "ad01-connor"
 
 
-***
+
 
 3. Installing the ADDS role 
 
@@ -62,6 +62,8 @@ EX:
 
 * Click next until you can start the install
 
+
+
 4. Configuring the server to be the primary domain controller for my domain (connor.local)
 
 Using Server manager I promoted the server to a domain controller 
@@ -72,6 +74,8 @@ EX:
 * In the "deployment configuration" tab click "add a new forest", type "connor.local"
 * Type in a DSRM password, "Lacrossekid3"
 * Click next until you can start the install
+
+
 
 5. Adding a DNS record for fw01
 
