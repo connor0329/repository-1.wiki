@@ -62,24 +62,45 @@ EX:
 
 * Click next until you can start the install
 
+4. Configuring the server to be the primary domain controller for my domain (connor.local)
 
+Using Server manager I promoted the server to a domain controller 
 
+EX:
+* In server manger click on the flag with a yellow "!" 
+* Click "Promote this server to a domain controller"
+* In the "deployment configuration" tab click "add a new forest", type "connor.local"
+* Type in a DSRM password, "Lacrossekid3"
+* Click next until you can start the install
 
+5. Adding a DNS record for fw01
 
+Using DNS Manager in Server Manager and forward and reverse lookup zones, I created a DNS record so that I can resolve "fw01.connor.local" to the I.P. "10.0.5.2." This is important because we can only access fw01 by IP address, not by name. 
 
+EX:
+* Open server manager, click the DNS tab
+* Right click on "AD01-CONNOR", select "DNS Manager"
+* Click the drop down for "Forward Lookup Zones"
+* Right click "connor.local", "New Host A or AAAA"
+* In the "name" field type "fw01-connor", in the "IP address" field type, "10.0.5.2"
+* Check the, "Update associated pointer (PTR) record" 
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/03923e80-476b-4df2-85a2-13a3ba36b99d">
+ 
 
+***
+
+Important information in this lab
 
 ***
 
 **Definitions**
 
 Active Directory Domain Services- 
+Forward lookup zone (DNS)- 
+Reverse lookup zone (DNS)- 
 
 
-
-
-
-
+***
 
 Other: 
 Administrator Password: Lacrossekid3
