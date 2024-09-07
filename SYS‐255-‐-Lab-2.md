@@ -172,6 +172,18 @@ EX:
 
 Important information in this lab
 
+**What does the "AD DS role" do and why do I need it?**
+**(Added in step 3 of this lab)**
+
+* The AD DS role is essential for managing network resources 
+* It provides a centralized system to store information about users, computers, and other devices on a network which makes it easier to manage resources
+* It also integrates with DNS to resolve domain names to IP addresses so devices on the network can locate and communicate with each other 
+
+**Why did I need to make the server the "primary domain controller" and what does a "domain controller" do?**
+* You need to configure the server to be the primary domain controller to manage and control the Active Directory (AD) for your network
+* Configuring your server as the primary domain controller makes it the main point for important tasks (listed below) in you network environment
+* A domain controller (DC) is a server that authenticates and authorizes users, manages security policies, and stores AD data (user accounts, passwords, and computer names
+* It makes sure everyone on the network can securely access shared resources, like files or printers, and helps to enforce network rules
 
 ***
 
