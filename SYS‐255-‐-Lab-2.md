@@ -82,6 +82,9 @@ EX:
 Using DNS Manager in Server Manager and forward and reverse lookup zones, I created a DNS record so that I can resolve "fw01.connor.local" to the I.P. "10.0.5.2." This is important because we can only access fw01 by IP address, not by name. 
 
 EX:
+
+**Forward Lookup Zone**
+
 * Open server manager, click the DNS tab
 * Right click on "AD01-CONNOR", select "DNS Manager"
 * Click the drop down for "Forward Lookup Zones"
@@ -89,7 +92,26 @@ EX:
 * In the "name" field type "fw01-connor", in the "IP address" field type, "10.0.5.2"
 * Check the, "Update associated pointer (PTR) record" 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/03923e80-476b-4df2-85a2-13a3ba36b99d">
- 
+
+**Reverse Lookup Zone**
+
+* Right click "Reverse Lookup Zones"
+* Click next until you get to Network ID, type "10.0.5"
+* Click next until finished 
+
+**Create a new PTR record from the A record of "fw01-connor" and "ad01-connor"**
+
+* Click back on "connor.local" from the "Forward Lookup Zone" tab 
+* Right click on "ad01-connor", properties
+* Uncheck "Update associated pointer (PTR) record", click apply, ok
+* Right click again on "ad01-connor" , properties
+* Check "Update associated pointer (PTR) record", click apply, ok
+* Repeat those same 4 previous steps for "fw01-connor" 
+* Click the drop down menu for "Reverse Lookup Zones", select 5.0.10.in-addr.arpa
+* The reverse dns entry for fw01 (10.0.5.2.) and ad01 (10.0.5.5) should now be in the 5.0.10 reverse lookup zone
+![image](https://github.com/user-attachments/assets/e17a9890-75bc-4d95-af45-f0f665fe155d)
+
+
 
 ***
 
