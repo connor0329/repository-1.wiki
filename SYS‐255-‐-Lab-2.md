@@ -100,6 +100,7 @@ Important information in this lab
 **Definitions**
 
 Active Directory Domain Services- 
+
 Forward lookup zone (DNS)- 
 Reverse lookup zone (DNS)- 
 
