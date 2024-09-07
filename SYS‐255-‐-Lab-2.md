@@ -144,6 +144,7 @@ EX:
 In wks01 I changed the DNS server and the domain member so it can join connor.local 
 
 EX:
+
 **Changing DNS Server**
 
 * Launch "wks01-SYS-255-02"
@@ -154,6 +155,7 @@ EX:
 * Select "Internet Protocol Version 4 (TCP/IPv4)", properties
 * In the "Preferred DNS Server" field, enter "10.0.5.5"
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/dabf3e46-55a7-469c-94b2-8cf5155f7dad">
+
 
 **Joining wks01 to my New Domain**
 
