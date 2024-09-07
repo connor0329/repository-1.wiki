@@ -112,10 +112,66 @@ EX:
 ![image](https://github.com/user-attachments/assets/e17a9890-75bc-4d95-af45-f0f665fe155d)
 
 
+6. Create named domain users on ad01
+
+Using server manager and "AD DS" (Active Directory Domain Services) I created a named domain administrator account and a non-privileged user account
+
+EX:
+
+**Domain Administrator Account**
+
+* Select the "AD DS" tab in server manager
+* Right click "AD01-CONNOR", select "Active Directory Users and Computers"
+* Right click "Users", "New", "User"
+<img width="539" alt="image" src="https://github.com/user-attachments/assets/5ed308a0-4342-486a-9b35-8a80761380b5">
+
+* Fill out the fields like this
+<img width="539" alt="image" src="https://github.com/user-attachments/assets/bdb750d8-0d2e-4ad5-96f3-6d579f0c442c">
+
+* Uncheck "user must change password at next login
+* Right click on the new user just made "Connor McCracken (adm)", "Add to a group"
+* In the "Enter the objects name to select" field type "Domain Admins"
+
+**Non-Privileged Account**
+
+* Follow the first 3 steps from above (Domain Administrator Account)
+* Fill out the fields like this 
+<img width="437" alt="image" src="https://github.com/user-attachments/assets/8fdcb0c5-ab06-4573-9bf5-2596a6c47596">
+
+
+7. Preparing wks01 to join connor.local
+
+In wks01 I changed the DNS server and the domain member so it can join connor.local 
+
+EX:
+**Changing DNS Server**
+
+* Launch "wks01-SYS-255-02"
+* Click on the internet tab in the bottom right, "Network and Internet Settings"
+* Select Ethernet, "Change Adapter Options"
+* Double click "Ethernet0"
+* Propeties
+* Select "Internet Protocol Version 4 (TCP/IPv4)", properties
+* In the "Preferred DNS Server" field, enter "10.0.5.5"
+<img width="395" alt="image" src="https://github.com/user-attachments/assets/dabf3e46-55a7-469c-94b2-8cf5155f7dad">
+
+**Joining wks01 to my New Domain**
+
+* Open Control Panel
+* Select "System and Security", "System" 
+* In the "computer name, domain, and workgroup" section click on "Change settings"
+* Click change
+* In the "Domain" section type "connor"
+![image](https://github.com/user-attachments/assets/49b2b08d-44c0-4137-b9f9-05dd44a29487)
+
+* If everything is done correctly you should be prompted with a administrator username and password
+   - Username: connor.mccracken-adm
+   - Password: Lacrossekid3
 
 ***
 
 Important information in this lab
+
 
 ***
 
