@@ -84,7 +84,7 @@ After reboot and logging in as "domain administrator," using DNS Manager in Serv
 
 EX:
 
-**Forward Lookup Zone**
+### **Forward Lookup Zone**
 
 * Open server manager, click the DNS tab
 * Right click on "AD01-CONNOR", select "DNS Manager"
@@ -204,27 +204,28 @@ Important information in this lab
 * DNS queries not handled locally are forwarded to "fw01" which will in turn forward to its DNS Server.
 
 **Why do I need a "DNS record" and what does it do?**
-**[Link to Step 5](#5-Adding-a-DNS-record-for-fw01)**
+**[Step 5](#5-Adding-a-DNS-record-for-fw01)**
 
 * Adding a DNS record allows devices on my network to resolve hostnames (like "fw01.connor.local") to their IP addresses (like "10.0.5.2")
 * DNS records allow devices using my server as their DNS to find and connect to other devices by name instead of remembering IP addresses
 * Adding a DNS record makes network communication more user-friendly, organized, and efficient
 
 **What does the "Forward Lookup Zone" do?**
-**(Step 5)**
+**[Step 5](#Forward-Lookup-Zone)**
 
 * The forward lookup zone is a part of the DNS server that maps domain names (like "fw01.connor.local") to their IP addresses (like "10.0.5.2")
 * It allows devices on the network to find other devices or services by name
 
 **What does the "Reverse Lookup Zone do?**
-**(Step 5)**
+**[Step 5](#5-Adding-a-DNS-record-for-fw01)**
 
 * The "reverse lookup zone" does the opposite of the "forward lookup zones"
 * It maps IP addresses back to their domain names
 * We need the reverse lookup zone to verify the identity of devices by resolving IP addresses to names
 
 **Why did we need to create a new PTR record from the A record of fw01-connor and ad01-connor, and what does creating a PTR check do?**
-**(Step 5)**
+**[Step 5](#5-Adding-a-DNS-record-for-fw01)**
+
 
 *
 
