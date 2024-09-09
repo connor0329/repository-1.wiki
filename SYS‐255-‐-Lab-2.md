@@ -94,7 +94,7 @@ EX:
 * Check the, "Update associated pointer (PTR) record" 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/03923e80-476b-4df2-85a2-13a3ba36b99d">
 
-**Reverse Lookup Zone**
+### **Reverse Lookup Zone**
 
 * Right click "Reverse Lookup Zones"
 * Click next until you get to Network ID, type "10.0.5"
@@ -211,13 +211,13 @@ Important information in this lab
 * Adding a DNS record makes network communication more user-friendly, organized, and efficient
 
 **What does the "Forward Lookup Zone" do?**
-**[Step 5](#Forward-Lookup-Zone)**
+**[FLZ](#Forward-Lookup-Zone)**
 
 * The forward lookup zone is a part of the DNS server that maps domain names (like "fw01.connor.local") to their IP addresses (like "10.0.5.2")
 * It allows devices on the network to find other devices or services by name
 
 **What does the "Reverse Lookup Zone do?**
-**[Step 5](#5-Adding-a-DNS-record-for-fw01)**
+**[RLZ](#Reverse-Lookup-Zone)**
 
 * The "reverse lookup zone" does the opposite of the "forward lookup zones"
 * It maps IP addresses back to their domain names
