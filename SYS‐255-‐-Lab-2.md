@@ -185,7 +185,7 @@ Important information in this lab
 * It also integrates with DNS to resolve domain names to IP addresses so devices on the network can locate and communicate with each other 
 
 **Why did I need to make the server the "primary domain controller" and what does a "domain controller" do?**
-**[Primary Domain Controller](#4-Configuring-the-server-to-be-the-primary-domain-controller-for-my-domain-connor-local)**
+**[Primary Domain Controller](#4-Configuring-the-server-to-be-the-primary-domain-controller-for-my-domain-connor.local)**
 
 * You need to configure the server to be the primary domain controller to manage and control the Active Directory (AD) for your network
 * Configuring your server as the primary domain controller makes it the main point for important tasks (listed below) in you network environment
