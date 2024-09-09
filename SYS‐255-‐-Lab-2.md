@@ -127,7 +127,8 @@ EX:
 <img width="539" alt="image" src="https://github.com/user-attachments/assets/5ed308a0-4342-486a-9b35-8a80761380b5">
 
 * Fill out the fields like this
-<img width="539" alt="image" src="https://github.com/user-attachments/assets/bdb750d8-0d2e-4ad5-96f3-6d579f0c442c">
+![image](https://github.com/user-attachments/assets/b176df64-a299-4f1d-831f-57cac8ca8784)
+
 
 * Uncheck "user must change password at next login
 * Right click on the new user just made "Connor McCracken (adm)", "Add to a group"
