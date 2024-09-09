@@ -178,7 +178,7 @@ EX:
 Important information in this lab
 
 **What does the "AD DS role" do and why do I need it?**
-**[AD DS](#3-Installing-the-ADDS-role)**
+**[AD DS](#3-Installing-the-AD-DS-role)**
 
 * The AD DS role is essential for managing network resources 
 * It provides a centralized system to store information about users, computers, and other devices on a network which makes it easier to manage resources
