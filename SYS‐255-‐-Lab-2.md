@@ -97,10 +97,11 @@ EX:
 ### **Reverse Lookup Zone**
 
 * Right click "Reverse Lookup Zones"
+* Select "New Zone"
 * Click next until you get to Network ID, type "10.0.5"
 * Click next until finished 
 
-**Create a new PTR record from the A record of "fw01-connor" and "ad01-connor"**
+### **Create a new PTR record from the A record of "fw01-connor" and "ad01-connor"**
 
 * Click back on "connor.local" from the "Forward Lookup Zone" tab 
 * Right click on "ad01-connor", properties
@@ -224,7 +225,7 @@ Important information in this lab
 * We need the reverse lookup zone to verify the identity of devices by resolving IP addresses to names
 
 **Why did we need to create a new PTR record from the A record of fw01-connor and ad01-connor, and what does creating a PTR check do?**
-**[Step 5](#5-Adding-a-DNS-record-for-fw01)**
+**[PTR Record](#Create-a-new-PTR-record-from-the-A-record-of-fw01-connor-and-ad01-connor)**
 
 
 *
