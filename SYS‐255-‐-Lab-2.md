@@ -50,7 +50,7 @@ Host configuration
 
 
 
-3. Installing the ADDS role 
+### 3. Installing the AD DS role 
 
 Using Server Manager I added the ADDS role and started the installation
 
@@ -178,7 +178,7 @@ EX:
 Important information in this lab
 
 **What does the "AD DS role" do and why do I need it?**
-**(Added in step 3 of this lab)**
+**[AD DS](#3-Installing-the-ADDS-role)**
 
 * The AD DS role is essential for managing network resources 
 * It provides a centralized system to store information about users, computers, and other devices on a network which makes it easier to manage resources
