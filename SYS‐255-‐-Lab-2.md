@@ -64,7 +64,7 @@ EX:
 
 
 
-4. Configuring the server to be the primary domain controller for my domain (connor.local)
+### 4. Configuring the server to be the primary domain controller for my domain (connor.local)
 
 Using Server manager I promoted the server to a domain controller 
 
@@ -185,7 +185,7 @@ Important information in this lab
 * It also integrates with DNS to resolve domain names to IP addresses so devices on the network can locate and communicate with each other 
 
 **Why did I need to make the server the "primary domain controller" and what does a "domain controller" do?**
-**(Step 4 of this lab)**
+**(#4-Configuring-the-server-to-be-the-primary-domain-controller-for-my-domain-connor-local)**
 
 * You need to configure the server to be the primary domain controller to manage and control the Active Directory (AD) for your network
 * Configuring your server as the primary domain controller makes it the main point for important tasks (listed below) in you network environment
@@ -226,7 +226,6 @@ Important information in this lab
 
 **Why did we need to create a new PTR record from the A record of fw01-connor and ad01-connor, and what does creating a PTR check do?**
 **[PTR Record](#Create-a-new-PTR-record-from-the-A-record-of-fw01-connor-and-ad01-connor)**
-
 
 *
 
