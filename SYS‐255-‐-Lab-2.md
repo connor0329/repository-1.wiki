@@ -73,13 +73,14 @@ EX:
 * Click "Promote this server to a domain controller"
 * In the "deployment configuration" tab click "add a new forest", type "connor.local"
 * Type in a DSRM password, "Lacrossekid3"
-* Click next until you can start the install
+* Click next until you can start the install, this will end with a reboot
+
 
 
 
 5. Adding a DNS record for fw01
 
-Using DNS Manager in Server Manager and forward and reverse lookup zones, I created a DNS record so that I can resolve "fw01.connor.local" to the I.P. "10.0.5.2." This is important because we can only access fw01 by IP address, not by name. 
+After reboot and logging in as "domain administrator," using DNS Manager in Server Manager and forward and reverse lookup zones, I created a DNS record so that I can resolve "fw01.connor.local" to the I.P. "10.0.5.2." This is important because we can only access fw01 by IP address, not by name. 
 
 EX:
 
@@ -182,10 +183,36 @@ Important information in this lab
 * It also integrates with DNS to resolve domain names to IP addresses so devices on the network can locate and communicate with each other 
 
 **Why did I need to make the server the "primary domain controller" and what does a "domain controller" do?**
+**(Step 4 of this lab)**
+
 * You need to configure the server to be the primary domain controller to manage and control the Active Directory (AD) for your network
 * Configuring your server as the primary domain controller makes it the main point for important tasks (listed below) in you network environment
 * A domain controller (DC) is a server that authenticates and authorizes users, manages security policies, and stores AD data (user accounts, passwords, and computer names
 * It makes sure everyone on the network can securely access shared resources, like files or printers, and helps to enforce network rules
+
+**What is the "DNS error" for after making the server a "primary domain controller?"**
+* The DNS error is due to the fact that I gave my environment a, ".local" top level domain, because it is intended for internal network use only (not accessible from the internet)
+* Valid top level domain would be ".com, .gov, .edu, and .net"
+
+**Why does the DNS server point back to 127.0.0.1?**
+**(Right after step 4)**
+
+* After reboot the DNS server points 127.0.0.1 (the local loopback address) because the server I set up is now acting as its own DNS server
+* Ensures the server can resolve domain names locally without having to rely on an external DNS server
+* By pointing to 127.0.0.1, the server can handle DNS queries for its own network, which improves performance and makes sure devices with the local domain can be found and communicated with efficiently
+* DNS queries not handled locally are forwarded to "fw01" which will in turn forward to its DNS Server.
+
+**Why do I need a DNS record and what does it do?**
+**(Step 5)**
+
+* Adding a DNS record allows devices on my network to resolve hostnames (like "fw01.connor.local") to their IP addresses (like 10.0.5.2)
+* DNS records allow devices using my server as their DNS to find and connect to other devices by name instead of remembering IP addresses
+* Adding a DNS record makes network communication more user-friendly, organized, and efficient
+
+**What does the Forward Lookup Zone do?**
+**(Step 5)**
+
+* 
 
 ***
 
