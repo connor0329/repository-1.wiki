@@ -78,7 +78,7 @@ EX:
 
 
 
-# 5. Adding a DNS record for fw01
+### 5. Adding a DNS record for fw01
 
 After reboot and logging in as "domain administrator," using DNS Manager in Server Manager and forward and reverse lookup zones, I created a DNS record so that I can resolve "fw01.connor.local" to the I.P. "10.0.5.2." This is important because we can only access fw01 by IP address, not by name. 
 
@@ -204,7 +204,7 @@ Important information in this lab
 * DNS queries not handled locally are forwarded to "fw01" which will in turn forward to its DNS Server.
 
 **Why do I need a "DNS record" and what does it do?**
-**(![[#5. Adding a DNS record for fw01]])**
+**[Link to Step 5](#5.-Adding-a-DNS-record-for-fw01)**
 
 * Adding a DNS record allows devices on my network to resolve hostnames (like "fw01.connor.local") to their IP addresses (like "10.0.5.2")
 * DNS records allow devices using my server as their DNS to find and connect to other devices by name instead of remembering IP addresses
