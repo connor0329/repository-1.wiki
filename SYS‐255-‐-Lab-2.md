@@ -22,7 +22,8 @@ EX:
 Using server manager and Windows "Network and Internet settings," I set the proper IP address, Netmask, Gateway, and DNS as well as changed my computer name to, "ad01-connor"
 
 EX:
-Network Configuration
+
+**Network Configuration**
 
 * Click on the internet tab in the bottom right of the home screen, Network and Internet settings 
 
@@ -41,7 +42,7 @@ Network Configuration
 <img width="406" alt="image" src="https://github.com/user-attachments/assets/9fa78ffa-1863-4397-b32c-9e4a2d9c4510">
 
 
-Host configuration 
+**Host configuration**
 * Open Server Manager
 * Select the local server tab on the left
 * Select Computer name, change
