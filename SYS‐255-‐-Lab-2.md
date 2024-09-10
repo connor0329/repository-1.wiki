@@ -241,6 +241,11 @@ EX:
 
 **Why did I have to change wks01 DNS to 10.0.0.5?**
 **[wks01 DNS](#7-preparing-wks01-to-join-connorlocal)**
+
+* The DNS for wks01 needed to be changed to 10.0.0.5 (the IP address of my "domain controller, ad01") to make sure that wks01 uses my domain's DNS server for name resolution
+* To join the domain ("connor.local"), wks01 needs to resolve the domain names and locate the domain controller ("ad01")
+* By setting the DNS to 10.0.0.5, wks01 can communicate directly with the domain controller, find other devices on the network, and participate fully in the domain's network environment
+
 ***
 
 **Definitions**
