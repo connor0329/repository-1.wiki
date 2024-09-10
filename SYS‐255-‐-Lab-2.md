@@ -142,7 +142,7 @@ EX:
 <img width="437" alt="image" src="https://github.com/user-attachments/assets/8fdcb0c5-ab06-4573-9bf5-2596a6c47596">
 
 
-7. Preparing wks01 to join connor.local
+# **7. Preparing wks01 to join connor.local**
 
 In wks01 I changed the DNS server and the domain member so it can join connor.local 
 
@@ -229,7 +229,7 @@ Important information in this lab
 
 * I created a PTR record to enable "reverse DNS" (right above)
 
-**Why did I need to created a "named domain administrator account" and a n"amed non-privileged" user account and what do they do?**
+**Why did I need to created a "named domain administrator account" and a "named non-privileged user account" and what do they do?**
 **[Named Domain ADM and Non-Privileged](#6-Create-named-domain-users-on-ad01)**
 
 * The "named domain administrator account" has elevated privileges 
@@ -237,6 +237,8 @@ Important information in this lab
 * The "named non-privileged user account" has limited access, allowing it to perform regular tasks without administrative access
 * This account would be used for day-to-day activities like logging in, accessing shared files, and using applications 
 
+**Why did I have to change wks01 DNS to 10.0.0.5?**
+**[wks01 DNS](#7-Preparing-wks01-to-join-connor-local)**
 ***
 
 **Definitions**
@@ -254,12 +256,12 @@ Administrator Password: Lacrossekid3
 
 **Named Domain Administrator Account**
 
-Username: connor.mccracken-adm
+Username: connor.mccracken-adm@connor or 
 
 Password: Lacrossekid3
 
 **Named Non-Privileged User**
 
-Username: connor.mccracken 
+Username: connor.mccracken@connor
 
 Password: Lacrossekid3
