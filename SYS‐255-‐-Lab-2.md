@@ -42,6 +42,7 @@ EX:
 <img width="406" alt="image" src="https://github.com/user-attachments/assets/9fa78ffa-1863-4397-b32c-9e4a2d9c4510">
 
 
+
 **Host configuration**
 * Open Server Manager
 * Select the local server tab on the left
