@@ -253,9 +253,11 @@ Other:
 Administrator Password: Lacrossekid3
 
 **Named Domain Administrator Account**
+
 Username: connor.mccracken-adm
 Password: Lacrossekid3
 
 **Named Non-Privileged User**
+
 Username: connor.mccracken 
 Password: Lacrossekid3
