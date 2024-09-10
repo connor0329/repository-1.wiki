@@ -114,13 +114,13 @@ EX:
 ![image](https://github.com/user-attachments/assets/e17a9890-75bc-4d95-af45-f0f665fe155d)
 
 
-6. Create named domain users on ad01
+### 6. Create named domain users on ad01
 
 Using server manager and "AD DS" (Active Directory Domain Services) I created a named domain administrator account and a non-privileged user account
 
 EX:
 
-### **Domain Administrator Account**
+**Domain Administrator Account**
 
 * Select the "AD DS" tab in server manager
 * Right click "AD01-CONNOR", select "Active Directory Users and Computers"
@@ -230,7 +230,7 @@ Important information in this lab
 * I created a PTR record to enable "reverse DNS" (right above)
 
 **Why did I need to created a "named domain administrator account" and a n"amed non-privileged" user account and what do they do?**
-**[Named Domain ADM](#Domain-Administrator-Account)**
+**[Named Domain ADM and Non-Privileged](#6-Create-named-domain-users-on-ad01)**
 
 * The "named domain administrator account" has elevated privileges 
 * These privileges are used for managing and configuring the entire domain, such as adding or removing users, managing group policies, and controlling security settings
