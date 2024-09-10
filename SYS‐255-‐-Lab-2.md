@@ -4,7 +4,7 @@
 
 # **What we did in this lab**
 
-**1. Changing the ad01 VM's network adapter to the proper LAN**
+### **1. Changing the ad01 VM's network adapter to the proper LAN**
 
 In Vsphere I edited ad01 virtual hardware settings so that it was on the correct LAN
 
@@ -17,7 +17,7 @@ EX:
 
 
 
-**2. Host and network configuration**
+### **2. Host and network configuration**
 
 Using server manager and Windows "Network and Internet settings," I set the proper IP address, Netmask, Gateway, and DNS as well as changed my computer name to, "ad01-connor"
 
@@ -142,7 +142,7 @@ EX:
 <img width="437" alt="image" src="https://github.com/user-attachments/assets/8fdcb0c5-ab06-4573-9bf5-2596a6c47596">
 
 
-# **7. Preparing wks01 to join connor.local**
+### **7. Preparing wks01 to join connor.local**
 
 In wks01 I changed the DNS server and the domain member so it can join connor.local 
 
@@ -175,7 +175,7 @@ EX:
 
 ***
 
-Important information in this lab
+### **Important information in this lab**
 
 **What does the "AD DS role" do and why do I need it?**
 **[AD DS](#3-Installing-the-AD-DS-role)**
