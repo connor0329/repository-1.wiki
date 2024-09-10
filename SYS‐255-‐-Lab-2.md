@@ -238,7 +238,7 @@ Important information in this lab
 * This account would be used for day-to-day activities like logging in, accessing shared files, and using applications 
 
 **Why did I have to change wks01 DNS to 10.0.0.5?**
-**[wks01 DNS](#7-Preparing-wks01-to-join-connor-local)**
+**[wks01 DNS](#7-preparing-wks01-to-join-connorlocal)**
 ***
 
 **Definitions**
@@ -265,3 +265,4 @@ Password: Lacrossekid3
 Username: connor.mccracken@connor
 
 Password: Lacrossekid3
+
