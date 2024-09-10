@@ -120,7 +120,7 @@ Using server manager and "AD DS" (Active Directory Domain Services) I created a 
 
 EX:
 
-**Domain Administrator Account**
+### **Domain Administrator Account**
 
 * Select the "AD DS" tab in server manager
 * Right click "AD01-CONNOR", select "Active Directory Users and Computers"
@@ -224,10 +224,18 @@ Important information in this lab
 * It maps IP addresses back to their domain names
 * We need the reverse lookup zone to verify the identity of devices by resolving IP addresses to names
 
-**Why did we need to create a new PTR record from the A record of fw01-connor and ad01-connor, and what does creating a PTR check do?**
+**Why did I need to create a new PTR record from the A record of fw01-connor and ad01-connor, and what does creating a PTR check do?**
 **[PTR Record](#Create-a-new-PTR-record-from-the-A-record-of-fw01-connor-and-ad01-connor)**
 
-*
+* I created a PTR record to enable "reverse DNS" (right above)
+
+**Why did I need to created a "named domain administrator account" and a n"amed non-privileged" user account and what do they do?**
+**[Named Domain ADM](#Domain-Administrator-Account)**
+
+* The "named domain administrator account" has elevated privileges 
+* These privileges are used for managing and configuring the entire domain, such as adding or removing users, managing group policies, and controlling security settings
+* The "named non-privileged user account" has limited access, allowing it to perform regular tasks without administrative access
+* This account would be used for day-to-day activities like logging in, accessing shared files, and using applications 
 
 ***
 
@@ -244,3 +252,10 @@ Reverse lookup zone (DNS)-
 Other: 
 Administrator Password: Lacrossekid3
 
+**Named Domain Administrator Account**
+Username: connor.mccracken-adm
+Password: Lacrossekid3
+
+**Named Non-Privileged User**
+Username: connor.mccracken 
+Password: Lacrossekid3
