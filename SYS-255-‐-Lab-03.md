@@ -1,0 +1,39 @@
+***
+
+# **What we did in this lab** 
+
+### **1. Pre config Settings for "dhcp01"**
+I configured "dhcp01" so that it was on the LAN before powering it on first and after powering on, logged in using the "default root password"
+
+EX:
+
+**Config for LAN**
+* Right click on "dchp01-SYS-255-02", edit settings
+* On the network adapter's drop down menu select, "SYS-255-02-LAN"
+
+**Default root password**
+* When prompted with "localhost login:", type "root"
+* When prompted with "password:", type "Ch@mpl@1n!22"
+
+### **2. Configuring dhcp01 network settings**
+
+I configured dhcp01's, IP Address and Netmask, Gateway, DNS, Search Domain, Hostname using "nmtui"
+
+EX:
+
+* Type "nmtui"
+* Click "Enter", on "Edit a connection", click "Enter" on "ens192"
+* Use the arrow keys to get to "<Automatic>", click Enter on "<Automatic>", use the arrow keys to select "Manual", click Enter
+* Use the arrow keys to get to "<show>" (right next to "<Automatic> in the IPv4 section), click Enter
+* Click Enter on "<Add...>", type "10.0.5.3/24" 
+* Using arrow keys go down to gateway, type "10.0.5.2"
+* Go down to "DNS servers", click Enter on "<Add...>", type "10.0.5.5"
+* Go down to "Search domains", click Enter on "<Add...", type "connor.local"
+* Go all the way down to "<OK>" and click Enter
+* Go all the way down to "<Back>", click Enter 
+* Select "Set system hostname", click Enter, type "dhcp01-connor" 
+* Go down to "<Quit>, click Enter, click Enter on "<OK>"
+
+
+
+
