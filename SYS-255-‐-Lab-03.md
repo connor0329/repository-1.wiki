@@ -78,7 +78,15 @@ EX:
 * When prompted with "Are you sure you want to continue connecting (yes/no)?", type "yes"
 ![image](https://github.com/user-attachments/assets/3c172898-e84a-4661-93f9-27b82f03b782)
 
-### 6. 
+### 6. Making "sys255" a directory in my "home directory" on dhcp01 using ssh 
+
+
+
+EX:
+
+* Type "cd ~" 
+* Type "mkdir sys255"
+
 
 
 ***
@@ -92,16 +100,30 @@ EX:
 
 **pwd** - Displays the full path of the current directory you are in within the terminal
 
-**cd /home** - changes the current directory to the "/home" directory
-**ls** - lists the files and directories in the current directory 
-**cd ..** changes the current directory to the parent directory of your current location
-**ls -l** - lists the files and directories in the current directory in "long format"
-**man hier** - opens the manual page that provides a detailed description of the standard directory structure of the linux filesystem, explaining the purpose and typical contents of each directory
-**cd ~** - changes the current directory to the user's home directory
-**mkdir** - 
+**cd /home** - Changes the current directory to the "/home" directory
 
-****
+**ls** - Lists the files and directories in the current directory 
 
+**cd ..** Changes the current directory to the parent directory of your current location
+
+**ls -l** - Lists the files and directories in the current directory in "long format"
+
+**man hier** - Opens the manual page that provides a detailed description of the standard directory structure of the linux filesystem, explaining the purpose and typical contents of each directory
+
+**cd ~** - Changes the current directory to the user's home directory
+
+**mkdir** - Used to create a new directory (you need to specify the name what directory you want to create)
+
+**groups** - Displays the groups that the current user belongs to 
+
+**sudo** - Allows a permitted user to execute a command with elevated (root or admin) privileges 
+
+**sudo -i** - Opens an interactive root shell that logs you in as the root user, providing a shell session with root privileges
+
+**whoami** - Displays the username of the current user who is executing the command
+ 
+***
+ 
 **Definitons**
 
 Parent Directory- 
