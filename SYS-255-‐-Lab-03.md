@@ -78,3 +78,29 @@ EX:
 * When prompted with "Are you sure you want to continue connecting (yes/no)?", type "yes"
 ![image](https://github.com/user-attachments/assets/3c172898-e84a-4661-93f9-27b82f03b782)
 
+### 6. 
+
+
+***
+
+**Important Information In this lab**
+
+
+***
+
+**What specific commands do**
+
+**pwd** - Displays the full path of the current directory you are in within the terminal
+**cd /home** - changes the current directory to the "/home" directory
+**ls** - lists the files and directories in the current directory 
+**cd ..** changes the current directory to the parent directory of your current location
+**ls -l** - lists the files and directories in the current directory in "long format"
+**man hier** - opens the manual page that provides a detailed description of the standard directory structure of the linux filesystem, explaining the purpose and typical contents of each directory
+**cd ~** - changes the current directory to the user's home directory
+**mkdir** - 
+
+****
+
+**Definitons**
+
+Parent Directory- 
