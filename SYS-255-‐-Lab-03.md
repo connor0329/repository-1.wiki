@@ -91,6 +91,7 @@ EX:
 **What specific commands do**
 
 **pwd** - Displays the full path of the current directory you are in within the terminal
+
 **cd /home** - changes the current directory to the "/home" directory
 **ls** - lists the files and directories in the current directory 
 **cd ..** changes the current directory to the parent directory of your current location
