@@ -53,4 +53,28 @@ EX:
    * For "Password:" type "Lacrossekid3"
 * You are now logged in as the privileged user
 
+### 4. Adding A and PTR records for dhcp01 to the DNS configuration on ad01
+
+
+
+EX:
+
+* Open server manager, click the DNS tab
+* Right click on "AD01-CONNOR", select "DNS Manager"
+* Click the drop down for "Forward Lookup Zones"
+* Right click "connor.local", "New Host A or AAAA"
+* In the "name" field, type "dhcp01-connor", in the "IP address" field type, "10.0.5.3"
+* Check the, "Update associated pointer (PTR) record"  
+<img width="738" alt="image" src="https://github.com/user-attachments/assets/e3b62930-2911-4d9a-8adc-9bc642e1c28e">
+
+### 5. Remote accessing "dhcp01" from "ad01"
+
+
+
+EX:
+
+* Open Windows Powershell
+* Type "ssh connor@dhcp01-connor"
+* When prompted with "Are you sure you want to continue connecting (yes/no)?", type "yes"
+![image](https://github.com/user-attachments/assets/3c172898-e84a-4661-93f9-27b82f03b782)
 
