@@ -88,15 +88,19 @@ EX:
 * Type "mkdir sys255"
 
 
-
 ***
 
-**Important Information In this lab**
+# **Important Information In this lab**
 
+**What does adding a user to the wheel group do and why do I need to add a user to the wheel group?**
 
 ***
 
 **What specific commands do**
+
+**nmtui** - command line tool used to configure network settings in a user-friendly interface
+
+**usermod -aG wheel** - used to add a user to the "wheel" group, which typically grants the user administrative privileges
 
 **pwd** - Displays the full path of the current directory you are in within the terminal
 
