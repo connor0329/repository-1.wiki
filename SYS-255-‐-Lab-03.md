@@ -34,6 +34,19 @@ EX:
 * Select "Set system hostname", click Enter, type "dhcp01-connor" 
 * Go down to "<Quit>, click Enter, click Enter on "<OK>"
 
+### **3. Adding a privileged user** 
 
+
+
+EX:
+
+* Type "useradd connor", then type "passwd connor" 
+* It will prompt you to type in a new password next to "New passowrd:", if done properly it will says "all authentication tokens updated successfully"
+* Type "usermod -aG wheel connor" 
+* Type "exit"
+* Sign in with your new user
+   * For "dchp01-connor login;" type "connor"
+   * For "Password:" type "Lacrossekid3"
+* 
 
 
