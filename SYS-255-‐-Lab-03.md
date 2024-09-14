@@ -33,6 +33,7 @@ EX:
 <img width="775" alt="image" src="https://github.com/user-attachments/assets/974bc5c3-f58f-4599-ae62-b4bcf644a2a9">
 
 
+
 * Go all the way down to "<OK>" and click Enter
 * Go all the way down to "<Back>", click Enter 
 * Select "Set system hostname", click Enter, type "dhcp01-connor" 
