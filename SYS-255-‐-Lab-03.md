@@ -29,6 +29,10 @@ EX:
 * Using arrow keys go down to gateway, type "10.0.5.2"
 * Go down to "DNS servers", click Enter on "<Add...>", type "10.0.5.5"
 * Go down to "Search domains", click Enter on "<Add...", type "connor.local"
+* It should look like this:
+<img width="775" alt="image" src="https://github.com/user-attachments/assets/974bc5c3-f58f-4599-ae62-b4bcf644a2a9">
+
+
 * Go all the way down to "<OK>" and click Enter
 * Go all the way down to "<Back>", click Enter 
 * Select "Set system hostname", click Enter, type "dhcp01-connor" 
@@ -41,12 +45,12 @@ EX:
 EX:
 
 * Type "useradd connor", then type "passwd connor" 
-* It will prompt you to type in a new password next to "New passowrd:", if done properly it will says "all authentication tokens updated successfully"
+* It will prompt you to type in a new password next to "New passowrd:", if done properly it will says "all authentication tokens updated successfully" (Password is "Lacrossekid3"
 * Type "usermod -aG wheel connor" 
 * Type "exit"
 * Sign in with your new user
    * For "dchp01-connor login;" type "connor"
    * For "Password:" type "Lacrossekid3"
-* 
+* You are now logged in as the privileged user
 
 
