@@ -100,7 +100,7 @@ EX:
 * Adding a user to the "wheel" group gives that user administrative privileges, similar to the administrator group in Windows
 * I needed to add a user to the "wheel" group to be able to perform administrative tasks without logging in as the root user
 
-**Why did I have to add A and PTR records for "dhcp01" to the DNS configuration on "ad01"** [A and PTR](#4-Adding-A-and PTR-records-for-dhcp01-to-the-DNS-configuration-on-ad01)
+**Why did I have to add A and PTR records for "dhcp01" to the DNS configuration on "ad01"** [A and PTR](#4-Adding-A-and-PTR-records-for-dhcp01-to-the-DNS-configuration-on-ad01)
 * Adding A and PTR records fir "dhcp01" to the DNS configuration on "ad01" allows devices in the network to resolve the hostname "dhcp01" to its IP address and perform reverse DNS lookups (IP address to hostname)
 
 **What is SSH, How was it used, and How is it helpful**
