@@ -90,9 +90,10 @@ EX:
 
 ***
 
-# **Important Information In this lab**
+### **Important Information In this lab**
 
 **What does adding a user to the wheel group do and why do I need to add a user to the wheel group?**
+* Adding a user to the "wheel" group gives that user administrative privileges, similar to the administrator group in Windows
 
 
 ***
