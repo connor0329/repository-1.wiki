@@ -96,6 +96,9 @@ EX:
 * Adding a user to the "wheel" group gives that user administrative privileges, similar to the administrator group in Windows
 
 
+
+
+
 ***
 
 **What specific commands do**
