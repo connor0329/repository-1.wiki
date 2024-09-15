@@ -118,8 +118,8 @@ EX:
 
 
 
-
-**What specific commands do**
+ 
+### **What specific commands do**
 
 **nmtui** - command line tool used to configure network settings in a user-friendly interface
 
