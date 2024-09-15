@@ -103,7 +103,7 @@ EX:
 **Why did I have to add A and PTR records for "dhcp01" to the DNS configuration on "ad01"** [A and PTR](#4-Adding-A-and-PTR-records-for-dhcp01-to-the-DNS-configuration-on-ad01)
 * Adding A and PTR records fir "dhcp01" to the DNS configuration on "ad01" allows devices in the network to resolve the hostname "dhcp01" to its IP address and perform reverse DNS lookups (IP address to hostname)
 
-**What is SSH, How was it used, and How is it helpful**
+**What is SSH, How was it used, and How is it helpful** [SSH](#5-Remote-accessing-dhcp01-from-wsk01)
 * SSH (Secure Shell) is a network protocol that allows secure, encrypted communication between two devices over a network
 * Its commonly used to remotely access and manage servers or network devices securely
 * SSH is used in the lab to remotely access "dhcp01" from "wks01" to perform administrative tasks, configure the system, and manage files
