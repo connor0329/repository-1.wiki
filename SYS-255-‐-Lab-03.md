@@ -3,6 +3,7 @@
 # **What we did in this lab** 
 
 ### **1. Pre config Settings for "dhcp01"**
+
 I configured "dhcp01" so that it was on the LAN before powering it on first and after powering on, logged in using the "default root password"
 
 EX:
@@ -40,7 +41,7 @@ EX:
 
 ### **3. Adding a privileged user** 
 
-
+I added a privileged user using commands and the wheel group, then logged in with that newly made privileged user
 
 EX:
 
@@ -55,7 +56,7 @@ EX:
 
 ### 4. Adding A and PTR records for dhcp01 to the DNS configuration on ad01
 
-
+I added A and PTR records for "dhcp01" to Server manager on "ad01" so I can resolve "dhcp01" IP address via hostname
 
 EX:
 
@@ -67,9 +68,9 @@ EX:
 * Check the, "Update associated pointer (PTR) record"  
 <img width="738" alt="image" src="https://github.com/user-attachments/assets/e3b62930-2911-4d9a-8adc-9bc642e1c28e">
 
-### 5. Remote accessing "dhcp01" from "ad01"
+### 5. Remote accessing "dhcp01" from "wsk01"
 
-
+Using SSH in Windows Powershell I remotely accessed "dhcp01" from "wks01"
 
 EX:
 
@@ -80,7 +81,7 @@ EX:
 
 ### 6. Making "sys255" a directory in my "home directory" on dhcp01 using ssh 
 
-
+I made a "sys255" directory in my "home directory" using SSH on "wks01" and commands 
 
 EX:
 
@@ -92,9 +93,18 @@ EX:
 
 ### **Important Information In this lab**
 
-**What does adding a user to the wheel group do and why do I need to add a user to the wheel group?**
+**What does adding a user to the wheel group do and why do I need to add a user to the wheel group?** [Wheel Group](#3-Adding-a-privileged-user)
 * Adding a user to the "wheel" group gives that user administrative privileges, similar to the administrator group in Windows
+* I needed to add a user to the "wheel" group to be able to perform administrative tasks without logging in as the root user
 
+**Why did I have to add A and PTR records for "dhcp01" to the DNS configuration on "ad01"**
+* Adding A and PTR records fir "dhcp01" to the DNS configuration on "ad01" allows devices in the network to resolve the hostname "dhcp01" to its IP address and perform reverse DNS lookups (IP address to hostname)
+
+**What is SSH, How was it used, and How is it helpful**
+* SSH (Secure Shell) is a network protocol that allows secure, encrypted communication between two devices over a network
+* Its commonly used to remotely access and manage servers or network devices securely
+* SSH is used in the lab to remotely access "dhcp01" from "wks01" to perform administrative tasks, configure the system, and manage files
+* SSH is helpful because it provides a secure way to manage systems remotely
 
 
 
