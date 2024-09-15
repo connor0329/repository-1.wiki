@@ -91,6 +91,9 @@ EX:
 
 ***
 
+
+
+
 ### **Important Information In this lab**
 
 **What does adding a user to the wheel group do and why do I need to add a user to the wheel group?** [Wheel Group](#3-Adding-a-privileged-user)
@@ -109,7 +112,11 @@ EX:
 
 
 
+
 ***
+
+
+
 
 **What specific commands do**
 
