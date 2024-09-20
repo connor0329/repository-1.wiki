@@ -32,6 +32,8 @@ EX:
 * Type "vi /etc/dhcp/dhcpd.conf
 * Type out the configurations exactly like this:
 <img width="391" alt="image" src="https://github.com/user-attachments/assets/9de88822-08b6-4579-9503-42ba2a9f6298">
+* Press "Esc", then type ":wq" and press "Enter" to save and quit.
+
 
 
 
@@ -92,6 +94,35 @@ EX:
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/f7fa5015-6423-4aee-a09a-61d3ddc0fd08">
 
 
-### 3. 
+### **3. Use Wireshark and "ipconifg" commands to capture the four DHCP messages between client and server**
+
+EX:
+
+* Start a Wireshark capture 
+* Type "ipconfig /release", then type "ipconfig /renew"
+* In Wireshark at the top type filter by "udp.port==67" 
+* End result should look like this 
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/93ead03a-74c7-4a0f-9ceb-f19991cf8ca6">
+
+
+### **4. Figure out how to change the default lease time given to dhcp clients to 1 hour with a max lease time of four hours**
+
+EX:
+
+* SSH into "dhcp01"
+* Type "sudo vi /etc/dhcp/dhcpd.conf"
+* Type in the "/etc/dhcp/dhcpd.conf" file these exact configurations to the end of what's already in there:
+<img width="404" alt="image" src="https://github.com/user-attachments/assets/c89499ba-9e10-4198-96a9-01e019871c64">
+* Press "Esc", then type ":wq" and press "Enter" to save and quit.
+* Type "sudo systemctl restart dhcpd"
+* Type "systemctl status dhcpd" to make sure its running
+* Exit the SSH
+* Type "ipconfig /release
+* Type "ipconfig /renew
+* Type "ipconfig /all", it should look like this:
+<img width="376" alt="image" src="https://github.com/user-attachments/assets/b334b076-d569-4b7c-859d-332f8c8abf90">
+
+
+
 
 
