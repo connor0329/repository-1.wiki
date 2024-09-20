@@ -135,18 +135,18 @@ EX:
 * You need to install DHCP services to automatically assign IP addresses to devices on a network, ensuring that each device has a unique IP without manual configuration
 * This simplifies network management and reduces the chance of IP conflicts 
 
-### **Why do I have to configure the firewall to allow incoming DHCP requests?**
+### **Why do I have to configure the firewall to allow incoming DHCP requests?** [DHCP Requests](#5-Configuring-the-firewall-to-allow-incoming-DHCP-requests)
 
 * By default, the firewall blocks traffic on certain ports for security reasons
 * DHCP operates on specific ports (UDP 67 and 68), and without allowing traffic through those ports, the DHCP server won't be able to respond to client requests, preventing devices from receiving IP addresses
 
-### **Why did I have to reconfigure networking on wks01 to dynamic addressing rather than static and what does that do?**
+### **Why did I have to reconfigure networking on wks01 to dynamic addressing rather than static and what does that do?** [Dynamic Addressing](#6-Re-configure-networking-on-wks01-to-use-dynamic-addressing-rather-than-static-addresses)
 
 * Dynamic addressing allows the DHCP server to automatically assign an IP address to the device 
 * This makes network management easier by avoiding manual IP configuration and reducing chances of conflicts or errors
 * Dynamic addressing ensures that the device receives an IP address from the available pool which can change over time 
 
-### **Why do I have to type "ipconfig /release" and "ipconfig /renew" to create the DHCP logs?**
+### **Why do I have to type "ipconfig /release" and "ipconfig /renew" to create the DHCP logs?** [DHCP Logs](#2-ssh-back-into-dhcp01-via-wks01-and-find-the-dhcp-log-associated-with-wks01s-request-for-dhcp-information)
 
 * These commands force the client (wks01) to release its current IP address and request a new one from the DHCP server
 * This interaction triggers the DHCP process, which is then logged by the server
