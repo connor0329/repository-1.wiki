@@ -1,6 +1,6 @@
 # What we Did in this Lab
 
-### **1. Disable IE Enhanced Security Configuration on ad01
+### **1. Disable IE Enhanced Security Configuration on ad01**
 
 
 
@@ -22,7 +22,7 @@ EX:
 * Type "sudo dnf install dhcp-server
 
 
-### **3. Configuring DHCP services 
+### **3. Configuring DHCP services** 
 
 
 
@@ -46,7 +46,7 @@ EX:
 * Type "systemctl enable dhcpd"
 
 
-### **5. Configuring the firewall to allow incoming DHCP requests
+### **5. Configuring the firewall to allow incoming DHCP requests**
 
 
 
