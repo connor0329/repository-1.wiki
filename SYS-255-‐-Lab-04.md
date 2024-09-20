@@ -125,6 +125,12 @@ EX:
 <img width="376" alt="image" src="https://github.com/user-attachments/assets/b334b076-d569-4b7c-859d-332f8c8abf90">
 
 
+# Important Information in the lab
+
+
+# What specific commands do
+
+
 
 
 
