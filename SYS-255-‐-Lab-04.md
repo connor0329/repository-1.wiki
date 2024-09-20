@@ -144,11 +144,25 @@ EX:
 
 * Dynamic addressing allows the DHCP server to automatically assign an IP address to the device 
 * This makes network management easier by avoiding manual IP configuration and reducing chances of conflicts or errors
-* 
+* Dynamic addressing ensures that the device receives an IP address from the available pool which can change over time 
+
+### **Why do I have to type "ipconfig /release" and "ipconfig /renew" to create the DHCP logs?**
+
+* These commands force the client (wks01) to release its current IP address and request a new one from the DHCP server
+* This interaction triggers the DHCP process, which is then logged by the server
+
+
 
 # What specific commands do
 
+**dnf** - Packet manager by Linux used to install update, and manage software packages
 
+EX: "sudo dnf install dhcp-server"
 
+**vi** - Text Editor in Linux used to create and modify files directly from the terminal
+  
+EX: "vi /etc/dhcp/dhcpd.conf"
+
+****
 
 
