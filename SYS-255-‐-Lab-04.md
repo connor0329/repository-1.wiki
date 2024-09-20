@@ -32,6 +32,7 @@ EX:
 * Type "vi /etc/dhcp/dhcpd.conf
 * Type out the configurations exactly like this:
 <img width="391" alt="image" src="https://github.com/user-attachments/assets/9de88822-08b6-4579-9503-42ba2a9f6298">
+
 * Press "Esc", then type ":wq" and press "Enter" to save and quit.
 
 
