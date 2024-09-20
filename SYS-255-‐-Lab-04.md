@@ -73,14 +73,14 @@ EX:
 
 # Deliverables
 
-### **1. Take a screenshot of the results of "ipconfig /all" after [Step 6](#6-Re-configure-networking-on-WKS01-to-use-dynamic-addressing-rather-than-static-addresses) **
+### **1. Take a screenshot of the results of "ipconfig /all" after [Step 6](#6-Re-configure-networking-on-WKS01-to-use-dynamic-addressing-rather-than-static-addresses)**
 
 EX:
 * Type "ipconfig /all", should look like this 
 <img width="581" alt="image" src="https://github.com/user-attachments/assets/7707f7b4-9f20-437a-8fbd-f891b99491b5">
 
 
-### **2. SSH back into "dhcp01" via 'wks01" and find the DHCP log associated with wks01's request for DHCP information
+### **2. SSH back into "dhcp01" via 'wks01" and find the DHCP log associated with wks01's request for DHCP information**
 
 EX:
 
