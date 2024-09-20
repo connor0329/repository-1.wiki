@@ -13,7 +13,7 @@ EX:
 
 ### **2. Installing DHCP on "dhcp01" using ssh**
 
-
+Using "ad01" I SSH into "dhcp01" and install DHCP
 
 EX:
 
@@ -24,7 +24,7 @@ EX:
 
 ### **3. Configuring DHCP services** 
 
-
+Using "VIM" (vi) I configured the .conf file for DHCP
 
 EX:
 
@@ -40,18 +40,21 @@ EX:
 
 ### **4. Starting DHCP services**
 
-
+Through SSH and using the command "systemctl" I enabled at boot and started DHCP services
 
 EX:
 
 * Type "systemctl start dhcpd"
 * Type "systemctl status dhcpd" to make sure it says, "Active: active (running)"
+<img width="531" alt="image" src="https://github.com/user-attachments/assets/82228e79-2e70-45e6-a0e0-528541fa82d8">
+
+
 * Type "systemctl enable dhcpd"
 
 
 ### **5. Configuring the firewall to allow incoming DHCP requests**
 
-
+Through SSH I used the "firewall-cmd" command to allow DHCP requests and checked if it was configured properly
 
 EX:
 
@@ -61,9 +64,9 @@ EX:
 <img width="357" alt="image" src="https://github.com/user-attachments/assets/8048f140-e719-419d-bcc5-2bc419f6da53">
 
 
-### **6. Re-configure networking on WKS01 to use dynamic addressing rather than static addresses**
+### **6. Re-configure networking on wks01 to use dynamic addressing rather than static addresses**
 
-
+On "wks01" I re-configured the network settings for IPv4 to use "dynamic addressing" 
 
 EX:
 
@@ -126,6 +129,21 @@ EX:
 
 
 # Important Information in the lab
+
+### **Why do I have to install DHCP services and what does it do**
+
+* You need to install DHCP services to automatically assign IP addresses to devices on a network, ensuring that each device has a unique IP without manual configuration
+* This simplifies network management and reduces the chance of IP conflicts 
+
+### **Why do I have to configure the firewall to allow incoming DHCP requests**
+
+* By default, the firewall blocks traffic on certain ports for security reasons
+* DHCP operates on specific ports (UDP 67 and 68), and without allowing traffic through those ports, the DHCP server won't be able to respond to client requests, preventing devices from receiving IP addresses
+
+### ****
+
+* 
+* 
 
 
 # What specific commands do
