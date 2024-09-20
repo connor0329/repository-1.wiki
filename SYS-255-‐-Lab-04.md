@@ -1,0 +1,78 @@
+# What we Did in this Lab
+
+### **1. Disable IE Enhanced Security Configuration on ad01
+
+
+
+EX:
+
+* On "ad01" open server manager, click on the "local server" tab on the left
+* Click the "on" or "off" next to "IE Enhanced Security Configuration"
+* Make sure "Administrators" is selected "off" and "Users" is selected "on"
+
+
+### **2. Installing DHCP on "dhcp01" using ssh**
+
+
+
+EX:
+
+* Launch windows powershell
+* ssh into connnor@dhcp01-connor
+* Type "sudo dnf install dhcp-server
+
+
+### **3. Configuring DHCP services 
+
+
+
+EX:
+
+* Type "sudo -i"
+* Type "vi /etc/dhcp/dhcpd.conf
+* Type out the configurations exactly like this:
+<img width="391" alt="image" src="https://github.com/user-attachments/assets/9de88822-08b6-4579-9503-42ba2a9f6298">
+
+
+
+### **4. Starting DHCP services**
+
+
+
+EX:
+
+* Type "systemctl start dhcpd"
+* Type "systemctl status dhcpd" to make sure it says, "Active: active (running)"
+* Type "systemctl enable dhcpd"
+
+
+### **5. Configuring the firewall to allow incoming DHCP requests
+
+
+
+EX:
+
+* Type "firewall-cmd --add-service=dhcp --permanent"
+* Type "firewall-cmd --reload
+* Type "firewall-cmd --list-all", make sure it says "dhcp" in front of "dhcpv6-client ssh"
+<img width="357" alt="image" src="https://github.com/user-attachments/assets/8048f140-e719-419d-bcc5-2bc419f6da53">
+
+
+### **6. Re-configure networking on WKS01 to use dynamic addressing rather than static addresses**
+
+
+
+EX:
+
+* Select "network and internet settings" from the bottom right of the home screen, click "change adapter options"
+* Ethernet 0, properties, IPv4, properties
+* Select "Obtain an IP address automatically"
+* Select "Obtain DNS server address automatically" 
+<img width="412" alt="image" src="https://github.com/user-attachments/assets/b7b1fd66-6221-4ba2-86f9-7b0728cffdc8">
+
+
+# Deliverables
+
+### **1. Take a screenshot of the results of "ipconfig /all" after [Step 6](#6-Re-configure-networking-on-WKS01-to-use-dynamic-addressing-rather-than-static-addresses) **
+
+
