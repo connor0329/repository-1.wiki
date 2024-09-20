@@ -130,7 +130,7 @@ EX:
 
 # Important Information in the lab
 
-### **Why do I have to install DHCP services and what does it do?**
+### **Why do I have to install DHCP services and what does it do?** [DHCP Services](#3-Configuring-DHCP-services)
 
 * You need to install DHCP services to automatically assign IP addresses to devices on a network, ensuring that each device has a unique IP without manual configuration
 * This simplifies network management and reduces the chance of IP conflicts 
