@@ -1,8 +1,8 @@
 # What we Did in this Lab
 
-### **1. Disable IE Enhanced Security Configuration on ad01**
+### **1. Disable IE Enhanced Security Configuration on "ad01"**
 
-
+On ad01 I used server manager to turn off the IE Enhanced security config
 
 EX:
 
@@ -74,5 +74,21 @@ EX:
 # Deliverables
 
 ### **1. Take a screenshot of the results of "ipconfig /all" after [Step 6](#6-Re-configure-networking-on-WKS01-to-use-dynamic-addressing-rather-than-static-addresses) **
+
+EX:
+* Type "ipconfig /all", should look like this 
+<img width="581" alt="image" src="https://github.com/user-attachments/assets/7707f7b4-9f20-437a-8fbd-f891b99491b5">
+
+
+### **2. SSH back into "dhcp01" via 'wks01" and find the DHCP log associated with wks01's request for DHCP information
+
+EX:
+
+* Open "Windows Powershell"
+* Type "ipconfig /release", then type "ipconfig /renew"
+* SSH into "dhcp01" on "wks01"
+* Type "sudo journalctl -u dhcpd | grep wks01-connor"
+* The final result should look like this:
+<img width="468" alt="image" src="https://github.com/user-attachments/assets/f7fa5015-6423-4aee-a09a-61d3ddc0fd08">
 
 
