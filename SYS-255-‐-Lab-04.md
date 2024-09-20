@@ -113,6 +113,7 @@ EX:
 * Type "sudo vi /etc/dhcp/dhcpd.conf"
 * Type in the "/etc/dhcp/dhcpd.conf" file these exact configurations to the end of what's already in there:
 <img width="404" alt="image" src="https://github.com/user-attachments/assets/c89499ba-9e10-4198-96a9-01e019871c64">
+
 * Press "Esc", then type ":wq" and press "Enter" to save and quit.
 * Type "sudo systemctl restart dhcpd"
 * Type "systemctl status dhcpd" to make sure its running
