@@ -163,6 +163,24 @@ EX: "sudo dnf install dhcp-server"
   
 EX: "vi /etc/dhcp/dhcpd.conf"
 
-****
+**systemctl** - Used to manage system services and control the systemd system manager
+
+EX: 
+
+* "systemctl start dhcpd" 
+* "systemctl status dhcpd"
+* "sudo systemctl restart dhcpd"
+
+**firewall-cmd** - Used to configure and manage the firewall
+
+EX:
+
+* "firewall-cmd --add-service=dhcp --permanent"
+* "firewall-cmd --reload
+* "firewall-cmd --list-all"
+
+**ipconfig /release** - Windows command that forces the computer to give up its current IP address assigned by the DHCP server
+
+**ipconfig /renew** - Windows command that request a new IP address from the DHCP server after the previous one has been released
 
 
