@@ -41,6 +41,7 @@ EX:
 ![image](https://github.com/user-attachments/assets/ac564caa-48ae-486f-a08f-bdd1cf85925e)
 
 * Type "ls -l /management", the owner should have "read(r), write(w)" privileges and group should have "read(r)" privileges  
+![image](https://github.com/user-attachments/assets/7f0e59e8-5d5a-45e2-9218-86e4abef9dc9)
 
 
 
