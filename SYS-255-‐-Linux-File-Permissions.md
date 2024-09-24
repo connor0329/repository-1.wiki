@@ -8,7 +8,7 @@ EX:
 * Be in root
 * Type "chmod" 770 /marketing"
 * Type "touch /marketing/newproducts.txt"
-* Type "ls -ld", both the owner and group should have "read(r), write(w), and execute(x)" priviledges
+* Type "ls -ld /marketing/newproducts.txt", both the owner and group should have "read(r), write(w), and execute(x)" priviledges
 ![image](https://github.com/user-attachments/assets/75006c06-4056-4358-bdca-4a7973d6c144)
 
 
@@ -47,8 +47,6 @@ EX:
 
 # What we did in this lab 
 
-
-### **3. Alice is the manager.  The new file, ~/management/bobreview.txt should only be accessible to Alice and the management group**
 
 ### **1. Creating Alice Bob and Fred on "dchp01"**
 
@@ -153,3 +151,16 @@ EX:
 * Make sure you're the user fred
 * Type "cd /marketing"
 * Type "chmod -v 600 fredfile.txt"
+
+
+# Important Information in this Lab
+
+
+### **What is the format for, "read (r), write (w) and execute (x) when typing "ls -ld" followed by a file or directory" **
+
+* An example of what an output after "ls -ld" looks like is: "drwx-xr-x"
+* The first character "d" indicates the file type
+* The next 9 characters represent the permissions for three categories
+   * Owner: "rwx" (read, write, execute)
+   * Group: "-xr" (no write, execute, read) 
+   * Others: 
