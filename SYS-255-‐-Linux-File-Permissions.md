@@ -158,9 +158,9 @@ EX:
 
 ### **What is the format for, "read (r), write (w) and execute (x) when typing "ls -ld" followed by a file or directory" **
 
-* An example of what an output after "ls -ld" looks like is: "drwx-xr-x"
-* The first character "d" indicates the file type
+* An example of what an output after "ls -ld" looks like is: "drwxr-xr--"
+* The first character "d" (directory) indicates the file type
 * The next 9 characters represent the permissions for three categories
    * Owner: "rwx" (read, write, execute)
-   * Group: "-xr" (no write, execute, read) 
-   * Others: 
+   * Group: "r-x" (read, no write, execute) 
+   * Others: "r--" (read, no write, no execute)
