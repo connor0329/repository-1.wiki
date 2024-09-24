@@ -156,7 +156,7 @@ EX:
 # Important Information in this Lab
 
 
-### **What is the format for, "read (r), write (w) and execute (x) when typing "ls -ld" followed by a file or directory" **
+### **What is the format for, "read (r), write (w) and execute (x) when typing "ls -ld" followed by a file or directory"**
 
 * An example of what an output after "ls -ld" looks like is: "drwxr-xr--"
 * The first character "d" (directory) indicates the file type
@@ -164,3 +164,44 @@ EX:
    * Owner: "rwx" (read, write, execute)
    * Group: "r-x" (read, no write, execute) 
    * Others: "r--" (read, no write, no execute)
+
+
+### **What is a shortcut using numbers for changing or removing permissions using "chmod" for a file type**
+
+* An example of this is something like "chmod 770 /marketing"
+* Each permission, "read (r), write (w), and execute (x)" have a corresponding number assigned to them  
+   * read (r) = 4
+   * write (w) = 2
+   * execute (x) = 1
+* So "chmod 770 /marketing" would give the "owner", "read (r), write (w) and execute (x)" privileges (4+2+1 = 7), the "group", "read (r), write (w) and execute (x)" privileges (4+2+1 = 7), and others no privileges (0) to the directory "/marketing"
+   * When u add it all up Owner (7), Group (7), and others (0), it becomes 770 
+
+
+# Commands
+
+**chmod** - Changes the permissions of a file or directory
+
+EX: 
+
+* "chmod 770 /marketing"
+* "chmod o-rwx /markeing"
+
+**touch** - Creates a new, empty file or updates the timestamp of an existing file
+
+EX: "touch /marketing/newproducts.txt"
+
+**ls -ld** - Lists detailed information about a directory or file without showing the contents f the directory
+
+EX: "ls -ld /marketing"
+
+**chgrp** - Changes the group ownership of a file or directory
+
+EX: "chgrp marketing /marketing"
+
+**chown** - Changes the ownership of a file or directory, 
+
+EX: "chown fred /marketing/newproducts.txt"
+
+**echo** - Displays a message or string of text to another output location
+
+EX: "echo "fred file" > /marketing/fredfile.txt"
