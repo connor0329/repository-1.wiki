@@ -1,0 +1,55 @@
+# What we did in this lab
+
+### **1. "Organizational Unit (OU)" structure creation on "ad01"**
+
+
+
+EX: 
+
+* Launch "ad01", open "server manager"
+* Click on the tab "AD DS", right click "AD01-CONNOR", click "Active Directory Users and Computers"
+* Right click "connor.local", hover over "new", select "Organizational Unit", type "SYS255"
+* Right click on the newly made organizatinal unit, "SYS255", create 3 more organizational units labeled, "Accounts", "Computer", and "Groups"
+<img width="392" alt="image" src="https://github.com/user-attachments/assets/943cc49f-fe01-4395-86dd-a457a62a8816">
+
+
+### **2. Creating Users and Groups within the newly created organizational unit "SYS255"**
+
+
+
+**Creating Users "bob", "alice", and "charlie"**
+
+EX:
+
+* Select the "Accounts" OU within the "SYS255", right click, hover over "new" and select "user"
+* Type in the "First name:" field "alice", type in the "User logon name:" field "alice
+* For password, uncheck "User must change password at next logon", make the password "pa$$word1"
+* Do the same thing for "bob" and "charlie" 
+
+
+**Drag WSK01-CONNOR from the "Computers" OU located in "connor.local" to "Computers" located in "SYS255"**
+
+EX:
+
+* Select the "Computers" OU from within "connor.local"
+* Select "WKS01-CONNOR", drag and drop it in "Computers" from within "SYS255"
+<img width="331" alt="image" src="https://github.com/user-attachments/assets/de533568-a12f-4e57-af3d-e843af4d5b71">
+
+
+**Within the "SYS255\Groups" OU, add a "global security group" called "custom-desktop" with users "Alice" and "Bob" (not Charlie) as "members"**
+
+EX:
+
+* Select "GroupS" from the "SYS255" OU, right click and hover over "new", select "Group"
+* In the "Group name:" field type, "custom-desktop", make sure "Global" in "Group scope" is selected and "Security" in "Group type" is selected
+<img width="333" alt="image" src="https://github.com/user-attachments/assets/1a18567a-c37d-4436-9e61-fb7c454eab24">
+
+* Right click "custom-desktop", located in the "Groups" OU, and select "Properties
+* Select the "Members" tab at the top 
+* Click "Add..." , in the "Enter the objects name to select" field type "alice", click the "Check Names" tab to the right, click "ok"
+* Do the same thing for "bob"
+* If both members are added successfully it should look like this:
+<img width="311" alt="image" src="https://github.com/user-attachments/assets/d87f6e2d-3593-4235-837e-336dc7d6eac2">
+
+
+
