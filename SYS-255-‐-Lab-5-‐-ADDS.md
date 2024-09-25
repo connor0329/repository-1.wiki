@@ -40,7 +40,7 @@ EX:
 
 EX:
 
-* Select "GroupS" from the "SYS255" OU, right click and hover over "new", select "Group"
+* Select "Groups" from the "SYS255" OU, right click and hover over "new", select "Group"
 * In the "Group name:" field type, "custom-desktop", make sure "Global" in "Group scope" is selected and "Security" in "Group type" is selected
 <img width="333" alt="image" src="https://github.com/user-attachments/assets/1a18567a-c37d-4436-9e61-fb7c454eab24">
 
