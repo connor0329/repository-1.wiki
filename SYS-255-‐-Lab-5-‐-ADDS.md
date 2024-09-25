@@ -36,6 +36,7 @@ EX:
 <img width="331" alt="image" src="https://github.com/user-attachments/assets/de533568-a12f-4e57-af3d-e843af4d5b71">
 
 
+
 **Within the "SYS255\Groups" OU, add a "global security group" called "custom-desktop" with users "Alice" and "Bob" (not Charlie) as "members"**
 
 EX:
