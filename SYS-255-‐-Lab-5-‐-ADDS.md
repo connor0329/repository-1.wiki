@@ -36,7 +36,6 @@ EX:
 <img width="331" alt="image" src="https://github.com/user-attachments/assets/de533568-a12f-4e57-af3d-e843af4d5b71">
 
 
-
 **Within the "SYS255\Groups" OU, add a "global security group" called "custom-desktop" with users "Alice" and "Bob" (not Charlie) as "members"**
 
 EX:
@@ -51,6 +50,10 @@ EX:
 * Do the same thing for "bob"
 * If both members are added successfully it should look like this:
 <img width="311" alt="image" src="https://github.com/user-attachments/assets/d87f6e2d-3593-4235-837e-336dc7d6eac2">
+
+
+### **3. **
+
 
 
 
