@@ -112,7 +112,10 @@ EX:
 * Select "sys255-desktop" from "SYS255", right click and select "edit"
 * Click the drop down arrow for "Policies" in the "User Configuration", click the drop down for "Administrative Temp", Select "Desktop"
 * In the "Desktop" folder click on "Remove Recycle Bin icon from desktop", click "policy setting" next to "Edit"
+<img width="591" alt="image" src="https://github.com/user-attachments/assets/f1d40e3b-54a1-4c55-8453-cb9072f7cad3">
+
 * Select "Enabled" the click "Apply", click "OK"
+<img width="520" alt="image" src="https://github.com/user-attachments/assets/6a8af457-c647-4e76-9851-a60690a6cede">
 
 
 # Deliverables 
