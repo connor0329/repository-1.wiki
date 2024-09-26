@@ -134,10 +134,12 @@ EX:
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/ba269155-35f8-4dad-8398-3723cfedd09a">
 
 
-### **2. Create a computer policy on "ad01" for "SYS255/Computers" that disables "Last Login"**
+### **2. Create a computer policy on "ad01" for "SYS255/Computers" that disables "Last Login", then show results of "gpudate /force" and "gpresult /scope computer /r"**
 
 
 EX:
+
+**Creating the computer policy on that disables "Last Login"**
 
 * Open "Server Manager"
 * Select "Tools" at the top, select "Group Policy Management"
@@ -147,5 +149,18 @@ EX:
 * Select the dropdown arrow for "Policies" under "Computer Configuration", "Windows Settings", "Security Settings", "Local Policies", Select "Security Options"
 * From within "Security Options" Find and select "Interactive Logon: Don't display username at sign-in"
 * Right click "Interactive Logon: Don't display username at sign-in", "Properties", check the "Define this policy setting:" click "Enabled", "Apply", "OK"
+<img width="1030" alt="image" src="https://github.com/user-attachments/assets/ae0a5d23-a387-47d0-a460-f8a6894bea5a">
+
+
+**Results of  "gpudate /force" and "gpresult /scope computer /r" on "wks01"**
+
+* Make sure you're on "wks01"
+* Type in "Windows Powershell", right click "Windows Powershell", select "Run as administrator"
+* When prompted with the administrator username type "connor.mccracken-adm", and for the password type "Lacrossekid3" 
+* In Windows Powershell Type "gpupdate /force"
+* Type "gpresult /scope computer /r"
+* If everything is done correctly the output of the above command should be:
+<img width="468" alt="image" src="https://github.com/user-attachments/assets/233e7f6e-ecab-424a-9d3e-7deb051f02d4">
+
 
 
