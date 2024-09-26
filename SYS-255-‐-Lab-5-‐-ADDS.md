@@ -121,4 +121,31 @@ EX:
 # Deliverables 
 
 
-### **1. **
+### **1. Log into "Alice" on "wks01" and show that there's no recycling bin, as well as show the results of "gpresult /r"**
+
+
+EX:
+
+* Launch "wks01"
+* Select "Other user", in the username field type "alice", in the password field type "pa$$word1"
+* Once logged in open "Windows Powershell"
+* Type "gpresult /r"
+* Should look like this:
+<img width="468" alt="image" src="https://github.com/user-attachments/assets/ba269155-35f8-4dad-8398-3723cfedd09a">
+
+
+### **2. Create a computer policy on "ad01" for "SYS255/Computers" that disables "Last Login"**
+
+
+EX:
+
+* Open "Server Manager"
+* Select "Tools" at the top, select "Group Policy Management"
+* Select "Computers" from within "SYS255", right click, "Create a GPO in this domain", name it "DisableLastLogin"
+* Select the newly create GPO 'DisableLastLogin", Under "Security Filtering" select "Authenticated Users" and "remove"
+* Right click "DisableLastLogin", select "Edit..."
+* Select the dropdown arrow for "Policies" under "Computer Configuration", "Windows Settings", "Security Settings", "Local Policies", Select "Security Options"
+* From within "Security Options" Find and select "Interactive Logon: Don't display username at sign-in"
+* Right click "Interactive Logon: Don't display username at sign-in", "Properties", check the "Define this policy setting:" click "Enabled", "Apply", "OK"
+
+
