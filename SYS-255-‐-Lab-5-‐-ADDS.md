@@ -103,4 +103,19 @@ EX:
 <img width="278" alt="image" src="https://github.com/user-attachments/assets/cd50788d-adcd-4a84-bc58-141f45a03245">
 
 
-### **4. **
+### **4. Removing the "Recycling bin" using "Group Policy Management Editor" for "sys255-desktop"**
+
+
+
+EX:
+
+* Select "sys255-desktop" from "SYS255", right click and select "edit"
+* Click the drop down arrow for "Policies" in the "User Configuration", click the drop down for "Administrative Temp", Select "Desktop"
+* In the "Desktop" folder click on "Remove Recycle Bin icon from desktop", click "policy setting" next to "Edit"
+* Select "Enabled" the click "Apply", click "OK"
+
+
+# Deliverables 
+
+
+### **1. **
