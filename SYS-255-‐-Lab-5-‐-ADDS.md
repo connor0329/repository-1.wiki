@@ -163,4 +163,18 @@ EX:
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/233e7f6e-ecab-424a-9d3e-7deb051f02d4">
 
 
+# **Important Information in This Lab**
 
+### **Why do I need an Organization Unit (OU) and what does it do?**
+
+* An Organizational Unit organizes and manages users, groups, and computers within your domain
+* It allows you to apply specific policies (like group policies) to objects within it 
+   * This helps to control and structure permissions, settings, and access 
+     efficiently across different departments or purposes
+* In this lab it helps to manage my "SYS255" setup
+
+
+### **Why did within the SYS25\Groups OU I add a global security group called "custom-desktop"?**
+
+* I added the "custom-desktop" global security group to manage permissions and apply specific group policies to a defined set of users, in this case, "Alice" and "Bob"
+* This allows me to control which users the sys255-desktop GPO applies to, making it easier to manage security and configurations for a specific group of users
