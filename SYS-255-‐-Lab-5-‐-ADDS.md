@@ -52,8 +52,55 @@ EX:
 <img width="311" alt="image" src="https://github.com/user-attachments/assets/d87f6e2d-3593-4235-837e-336dc7d6eac2">
 
 
-### **3. **
+### **3. Creating a group policy that defines some User level settings**
 
 
+**Creating a new "group policy object (GPO)" called "sys255-desktop" in "SYS255"**
+
+EX:
+
+* Click "tools" at the top of the home page of "server manager", select "Group Policy Management"
+* Select "SYS255", right click and select "Create a GPO in this domain, and Link it here.."
+* In the name field type, "sys255-desktop" then select "ok"
+<img width="553" alt="image" src="https://github.com/user-attachments/assets/9db02a70-6f05-4514-acf7-fb11838edbef">
 
 
+**Adding the "custom-desktop" group created in Step 2 to the "Security Filter"**
+
+EX:
+
+* Select the newly created GPO, "sys255-desktop" located in the "SYS255" OU
+* Make sure you're in the "Scope" tab at the top
+* In the "Security Filtering" tab click "Add..."
+* In the "Enter the name object to select" field type, "custom-desktop", click "Check Names", click "OK"
+<img width="563" alt="image" src="https://github.com/user-attachments/assets/b2db1c6b-f2c7-4d1c-8278-21a9afe26265">
+
+
+**Removing "Authenticated Users" from the "Security Filtering"**
+
+EX:
+
+* Select "Authenticated Users" in "Security Filtering"
+* Click "Remove", click "OK" when prompted if you're sure you want to delete 
+
+
+**Add "Domain Computers" to "Security Filtering"**
+
+EX:
+
+* Select "Add..." in "Security Filtering"
+* In the "Enter the name object to select" field type, "Domain Computers", click "Check Names", click "OK"
+
+
+**Uncheck "Apply Group Policy" in the "Delegation" tab for "Domain Computers"**
+
+EX:
+
+* Select the "Delegation" tab at the top, click "Advanced"
+* In the "Group or user names:" field, select "Domain Computers"
+* In the "Permissions for Domain Computers" make sure read is checked for "Allow" and "Apply Group Policy" is checked for "Deny"
+* Click "Apply" at the bottom, click "OK"
+<img width="278" alt="image" src="https://github.com/user-attachments/assets/cd50788d-adcd-4a84-bc58-141f45a03245">
+
+
+### **4. **
