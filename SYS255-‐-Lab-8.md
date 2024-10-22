@@ -54,7 +54,17 @@ For "Password:" type "Lacrossekid3"
 You are now logged in as the privileged user
 
 
-### **4. Adding A and PTR records for dhcp01 to the DNS configuration on ad01**
+### *4. Disabling remote root ssh access**
+
+EX:
+
+* Type "sudo vi /etc/ssh/sshd_config"
+* Edit the config file like this:
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/87af1177-21e1-46d3-8d05-b8ffa0d79db2">
+
+
+
+### **5. Adding A and PTR records for dhcp01 to the DNS configuration on ad01**
 
 I added A and PTR records for "dhcp01" to Server manager on "ad01" so I can resolve "dhcp01" IP address via hostname
 
@@ -68,7 +78,7 @@ In the "name" field, type "web01-connor", in the "IP address" field type, "10.0.
 Check the, "Update associated pointer (PTR) record"
 
 
-### **5. Installing the httpd daemon and adding HTTP and HTTPS defined services to my firewall permanently**
+### **6. Installing the httpd daemon and adding HTTP and HTTPS defined services to my firewall permanently**
 
 EX:
 
@@ -80,8 +90,20 @@ EX:
 * Type "sudo systemctl start httpd"
 
 
-### **6. Joining web01 to the connor.local domain
+### **7. Joining web01 to the connor.local domain
 
 EX:
 
-* 
+* Type "sudo dnf install realmd samba samba-common oddjob oddjob-mkhomedir sssd"
+* Type "realm join --user=connor.mccracken-adm@connor.local connor.local"
+
+
+# What we did in this lab
+
+****
+
+
+
+# Deliverables
+
+### **1. **
