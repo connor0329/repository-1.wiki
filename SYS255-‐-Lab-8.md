@@ -17,7 +17,7 @@ EX:
 
 ### **Configuring dhcp01 network settings**
 
-I configured dhcp01's, IP Address and Netmask, Gateway, DNS, Search Domain, Hostname using "nmtui"
+I configured web01's, IP Address and Netmask, Gateway, DNS, Search Domain, Hostname using "nmtui"
 
 EX:
 
