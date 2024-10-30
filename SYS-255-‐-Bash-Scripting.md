@@ -40,9 +40,55 @@ EX:
 <img width="639" alt="image" src="https://github.com/user-attachments/assets/5303bb87-419d-4272-adaa-1bd9cd5682d5">
 
 
-### **5. **
+### **5. Creating a Bash script**
+
+Bash scripts are text files containing a series of commands for the bash shell, allowing you to automate tasks by running the script
+
+EX:
+
+* Type "sudo vi info.sh"
+* Within that file type:
+<img width="268" alt="image" src="https://github.com/user-attachments/assets/c1626e3c-be81-4e5a-9cb6-ab5d1cc07c6b">
 
 
+### **6. Using "bash" to execute the "info.sh" bash script*
+
+The "bash" command is used to execute a Bash script file
+
+EX:
+
+* Type "bash info.sh" (file just previously created in the prior step)
+* Output should look like this:
+<img width="709" alt="image" src="https://github.com/user-attachments/assets/5b76ea78-00c6-42e4-b1f7-c9ede60838d1">
+
+
+### **7. Changing the file permissions for "info.sh" to executable (x) for the current user**
+
+In order to execute a file, the file must have the executable flag set (x)
+
+EX:
+
+* Type "chmod +x info.sh" to change the file permissions to executable (x)
+* The call to the script must be prepended with ./ in order to execute
+* Type "./info.sh" 
+<img width="711" alt="image" src="https://github.com/user-attachments/assets/28a1a614-1c3a-464e-a81e-3f548262db59">
+
+
+### **8. Using a parsing script with the "/etc/group" file **
+
+A parsing script reads and analyzes data or text to extract specific information or convert it into a usable format
+
+EX:
+
+* Type "awk -F '[:]' '{ print "group:" $1, " groupid:" $3 " members: " $4 }' /etc/group"
+<img width="717" alt="image" src="https://github.com/user-attachments/assets/0f9ff1ac-b3c3-4444-96ac-38c07ed5c249">
+
+* The way this parsing script works is it grabs and displays the 1st, 3rd, and 4th fields ("$1, $3, $4" ) from the /etc/group file
+* If you "cat" the "/etc/group" file you can see that the 1st field is the "group", the 3rd is the "uid", and the 4th is the "members"
+<img width="379" alt="image" src="https://github.com/user-attachments/assets/34f8e72a-9426-43ce-b51f-6fd33566a9f2">
+
+
+### **9. **
 
 # Important things to remember 
 
