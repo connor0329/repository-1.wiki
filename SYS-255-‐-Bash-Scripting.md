@@ -129,7 +129,14 @@ EX:
 
 * The way it works is it uses Same "for loop" as in "Step 10", if the ping results as an error ("if ping -c 1 10.0.5.$i | grep -q error;") it will do nothing and move onto the next number in the loop ("then :"), but if it doesn't return an error than it will perform an nslookup on that same IP ("else nslookup 10.0.5..$i") then move onto the next number in the loop ('fi")
 
-### **5. **
+### **5. Creating a bash script that will ask for user input on "nmap parameters"  and then execute those parameters after nmap is installed on the "10.0.5.0/24" network**
+
+* Type "sudo dnf install nmap"
+* Type sudo vi nmap_script.sh
+* Fill out the script like this
+<img width="448" alt="image" src="https://github.com/user-attachments/assets/7a47fbbb-3a3c-406f-bf88-708765893e99">
+
+* The way this script works is, once its executed, it asks the user the parameters they'd like to use (echo "Enter the Nmap paramters:"), then it assigns the users output to the variable "nmap_params" ("read nmap_params"), and then it uses that variable to then perform any type of nmap on the 10.0.5.0/24 network ("nmap $nmap_params 10.0.5.0/24")
 
 
 # Important things to remember 
