@@ -88,7 +88,49 @@ EX:
 <img width="379" alt="image" src="https://github.com/user-attachments/assets/34f8e72a-9426-43ce-b51f-6fd33566a9f2">
 
 
-### **9. **
+### **9. Brace Expansion**
+
+Using braces ({}) you create multiple directories within a directory
+
+EX:
+
+* Type "mkdir -p bashstuff/{dira,dirb,dirc}/sub1/sub2"
+* Type "tree bashstff/" to get the output of the previous command
+<img width="480" alt="image" src="https://github.com/user-attachments/assets/ebe2e5d5-47e6-41b4-8c29-317783afa071">
+
+* As you can see the initial command made the directory "bashstuff", then made the directories, "dira, dird, and dirc" within "bashstuff", and lasty made the directories "sub1 and sub2" within each the "dira, dirb, and dirc"
+
+
+### **10. Loops**
+
+Loops are programming structures that repeat a set of instructions until a specific condition is met
+
+EX:
+
+* Type "for i in $(seq 1 10); do echo num:$i; done"
+<img width="488" alt="image" src="https://github.com/user-attachments/assets/bfa3838a-1ce8-4184-92e0-471abf4cc4cf">
+
+* The way this loop works is for every number 1-10 ("for i in $(seq 1 10);") write out num: ("do echo num:") followed by the number of the sequence the loop is currently on ("num:$i")
+
+
+### **11. **
+
+
+
+# Important Information in the Lab
+
+# Deliverables
+
+### **4. **
+
+* Type "sudo vi nslu.sh"
+* Fill out the script like this:
+<img width="370" alt="image" src="https://github.com/user-attachments/assets/4a83358e-d2ac-4364-8adf-ca06c2f4c6f2">
+
+* The way it works is it uses Same "for loop" as in "Step 10", if the ping results as an error ("if ping -c 1 10.0.5.$i | grep -q error;") it will do nothing and move onto the next number in the loop ("then :"), but if it doesn't return an error than it will perform an nslookup on that same IP ("else nslookup 10.0.5..$i") then move onto the next number in the loop ('fi")
+
+### **5. **
+
 
 # Important things to remember 
 
