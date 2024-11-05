@@ -34,7 +34,7 @@ EX:
 * Go down to "DNS servers", click Enter on "<Add...>", type "10.0.5.6"
 * Go down to "Search domains", click Enter on "<Add...", type "connor.local"
 * It should look like this:
-<img width="750" alt="image" src="https://github.com/user-attachments/assets/f4f0a73f-7921-4d12-9a5c-960e705fbd0b">
+<img width="704" alt="image" src="https://github.com/user-attachments/assets/5f9c2a1e-a0e5-44ce-b22a-c4d2820e0f90">
 
 * Go all the way down to "OK" and click Enter
 * Go all the way down to "Back", click Enter
@@ -79,7 +79,9 @@ EX:
 * Right click on "AD01-CONNOR", select "DNS Manager"
 * Click the drop down for "Forward Lookup Zones"
 * Right click "connor.local", "New Host A or AAAA"
-* In the "name" field, type "blog-connor", in the "IP address" field type, "10.0.5.22"
+* In the "name" field, type "blog01-connor", in the "IP address" field type, "10.0.5.22"
 * Check the, "Update associated pointer (PTR) record"
 
+
+### **6. **
 
