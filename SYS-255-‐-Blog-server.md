@@ -83,5 +83,103 @@ EX:
 * Check the, "Update associated pointer (PTR) record"
 
 
-### **6. **
+### **6. Joining web01 to the connor.local domain**
+
+
+
+EX:
+
+* Type "sudo dnf install realmd samba samba-common oddjob oddjob-mkhomedir sssd"
+* Type "sudo realm join --user=connor.mccracken-adm@CONNOR.LOCAL CONNOR.LOCAL"
+
+
+### **7. Installing Apache Web Server**
+
+
+
+EX:
+
+* Type "sudo dnf install httpd -y"
+* Type "sudo systemctl start httpd"
+* Type "sudo systemctl enable httpd"
+
+
+### **8. Installing MySQL (MariaDB)**
+
+
+EX:
+
+* Type "sudo dnf install mariadb-server -y"
+* Type "sudo systemctl start mariadb"
+* Type "sudo sytemctl enable mariadb"
+* Type "sudo mysql_secure_installation"
+
+
+### **9. Setting up a database for Wordpress**
+
+
+
+EX:
+
+**Log into MariaDB as root**
+
+* Type "sudo mysql -u root -p"
+* When prompted with password enter, "Lacrossekid3"
+
+**Creating a new database for WordPress**
+
+* Type "CREATE DATABASE wordpress_db;"
+<img width="570" alt="image" src="https://github.com/user-attachments/assets/14fdfa92-3d91-4ad2-81b9-a809dd3c5c7c">
+
+**Creating a new user and granting it privileges**
+
+* Type out these commands line by line:
+<img width="602" alt="image" src="https://github.com/user-attachments/assets/cd00afb1-5a36-4908-8526-c10270e9416c">
+
+
+### **10. Installing PHP**
+
+
+EX:
+
+* Type "sudo dnf install php php-mysqlnd php-fpm php-json php-xml php-gd -y"
+* Type "sudo sytemctl restart httpd"
+
+
+### **11. Downloading and Configuring WordPress**
+
+
+EX:
+
+**Downloading the latest version**
+
+* Type "sudo dnf install wget"
+* Type "cd /tmp
+* Type "wget https://wordpress.org/latest.tar.gz'
+* Type "tar -xvzf latest.tar.gz"
+
+**Moving WordPress to the Apache dictionary**
+
+* Type "sudo mv wordpress /var/www/html/blog"
+
+**Setting Permissions**
+
+* sudo chown -R apache:apache /var/www/html/blog
+* sudo chmod -R 755 /var/www/html/blog
+
+**Configuring WordPress by creating a configuration file**
+
+* cd /var/www/html/blog
+* cp wp-config-sample.php wp-config.php
+
+
+
+
+
+
+### **12. **
+
+
+
+
 
