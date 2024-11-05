@@ -47,14 +47,39 @@ EX:
 
 EX:
 
-Type "useradd connor", then type "passwd connor"
-It will prompt you to type in a new password next to "New passowrd:", if done properly it will says "all authentication tokens updated successfully" (Password is "Lacrossekid3#"
-Type "usermod -aG wheel connor"
-Type "exit"
-Sign in with your new user
-For "blog01-connor login;" type "connor"
-For "Password:" type "Lacrossekid3"
-You are now logged in as the privileged user
+* Type "useradd connor", then type "passwd connor"
+* It will prompt you to type in a new password next to "New passowrd:", if done properly it will says "all authentication tokens updated successfully" (Password is "Lacrossekid3#"
+* Type "usermod -aG wheel connor"
+* Type "exit"
+* Sign in with your new user
+* For "blog01-connor login;" type "connor"
+* For "Password:" type "Lacrossekid3"
+* You are now logged in as the privileged user
 
+
+
+### **4. Disabling remote ssh access**
+
+
+EX:
+
+* Type "sudo vi /etc/ssh/sshd_config"
+* Edit the config file like this:
+<img width="859" alt="image" src="https://github.com/user-attachments/assets/595de325-5e53-4d11-9e81-9e5fd64d5c8d">
+
+
+
+### **5. Adding A and PTR records for dhcp01 to the DNS configuration on ad01**
+
+I added A and PTR records for "blog01" to Server manager on "ad01" so I can resolve "blog01" IP address via hostname
+
+EX:
+
+* Open server manager, click the DNS tab
+* Right click on "AD01-CONNOR", select "DNS Manager"
+* Click the drop down for "Forward Lookup Zones"
+* Right click "connor.local", "New Host A or AAAA"
+* In the "name" field, type "blog-connor", in the "IP address" field type, "10.0.5.22"
+* Check the, "Update associated pointer (PTR) record"
 
 
