@@ -44,14 +44,14 @@ I added a privileged user using commands and the wheel group, then logged in wit
 
 EX:
 
-Type "useradd connor", then type "passwd connor"
-It will prompt you to type in a new password next to "New passowrd:", if done properly it will says "all authentication tokens updated successfully" (Password is "Lacrossekid3#"
-Type "usermod -aG wheel connor"
-Type "exit"
-Sign in with your new user
-For "web01-connor login;" type "connor"
-For "Password:" type "Lacrossekid3"
-You are now logged in as the privileged user
+* Type "useradd connor", then type "passwd connor"
+* It will prompt you to type in a new password next to "New passowrd:", if done properly it will says "all authentication tokens updated successfully" (Password is "Lacrossekid3#"
+* Type "usermod -aG wheel connor"
+* Type "exit"
+* Sign in with your new user
+* For "web01-connor login;" type "connor"
+* For "Password:" type "Lacrossekid3"
+* You are now logged in as the privileged user
 
 
 ### *4. Disabling remote root ssh access**
@@ -70,12 +70,12 @@ I added A and PTR records for "dhcp01" to Server manager on "ad01" so I can reso
 
 EX:
 
-Open server manager, click the DNS tab
-Right click on "AD01-CONNOR", select "DNS Manager"
-Click the drop down for "Forward Lookup Zones"
-Right click "connor.local", "New Host A or AAAA"
-In the "name" field, type "web01-connor", in the "IP address" field type, "10.0.5.10"
-Check the, "Update associated pointer (PTR) record"
+* Open server manager, click the DNS tab
+* Right click on "AD01-CONNOR", select "DNS Manager"
+* Click the drop down for "Forward Lookup Zones"
+* Right click "connor.local", "New Host A or AAAA"
+* In the "name" field, type "web01-connor", in the "IP address" field type, "10.0.5.10"
+* Check the, "Update associated pointer (PTR) record"
 
 
 ### **6. Installing the httpd daemon and adding HTTP and HTTPS defined services to my firewall permanently**
