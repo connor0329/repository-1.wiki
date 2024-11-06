@@ -151,7 +151,7 @@ EX:
 
 EX:
 
-**Downloading the latest version**
+**Download the latest version**
 
 * Type "sudo dnf install wget"
 * Type "cd /tmp
@@ -167,11 +167,34 @@ EX:
 * sudo chown -R apache:apache /var/www/html/blog
 * sudo chmod -R 755 /var/www/html/blog
 
-**Configuring WordPress by creating a configuration file**
+**Configure the WordPress by creating a configuration file**
 
 * cd /var/www/html/blog
 * cp wp-config-sample.php wp-config.php
 
+**Edit the wp-config.php file**
+
+* sudo vi wp-config.php
+* Edit the config file like this:
+<img width="605" alt="image" src="https://github.com/user-attachments/assets/46ef1f7b-9390-40fc-9640-503478222cea">
+
+
+### **12. Open the Firewall**
+
+
+EX:
+
+* sudo firewall-cmd --permanent --add-service=http
+* sudo firewall-cmd --permanent --add-service=https
+* sudo firewall-cmd --reload
+
+
+### **13. Accessing the Blog on Chrome**
+
+* Open Chrome
+* Type in the search bar "http://blog01-connor/blog
+* Fill out the requirements on the webpage like this:
+<img width="743" alt="image" src="https://github.com/user-attachments/assets/b9efbb33-e44f-4890-ac05-cf665beea712">
 
 
 
